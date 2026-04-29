@@ -1,0 +1,21 @@
+{
+  "name": "ai-based-ui",
+  "version": "1.0.0",
+  "description": "AI-Based Multi-Modal UI Control System",
+  "scripts": {
+    "start": "python app.py",
+    "install:python": "pip install -r requirements.txt",
+    "dev": "npm run install:python && npm start"
+  },
+  "keywords": [
+    "ai",
+    "computer-vision",
+    "gesture-control",
+    "flask"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

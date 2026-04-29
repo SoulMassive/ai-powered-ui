@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+tfenv/
+.venv/
+.env
+
+# IDEs
+.idea/
+.vscode/
+*.code-workspace
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project Specific
+Based/
+Code/
+S/
+UI/
+files/
+*.whl
+
+# Large Model files (Optional, keeping .h5 for now as it's small enough)
+# keras_model.h5
